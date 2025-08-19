@@ -24,6 +24,8 @@ This project helps protect privacy by masking confidential details before sharin
 - **Backend (optional API):** Node.js, Express  
 
 ---
+<img width="1910" height="868" alt="image" src="https://github.com/user-attachments/assets/dcd25301-aa5f-41ff-958b-e442a79829d9" />
+
 
 ## 📦 Installation
 
